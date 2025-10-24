@@ -1,0 +1,4 @@
+Partner_ID,partnerName,legalAdress,email,phone,rating,discount,productRealized
+1,ООО "Вектор","г. Москва ул. Ленина 15","vector@mail.ru","79161234567",4,5.0,150
+2,ИП Сидоров,"г. Санкт-Петербург Невский пр. 25","sidorov@yandex.ru","79211234568",3,3.5,80
+3,ЗАО "ТехноПро","г. Екатеринбург ул. Мира 10","technopro@gmail.com","73431234569",5,7.0,200
